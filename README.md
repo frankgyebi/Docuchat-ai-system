@@ -1,6 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36266668/README.md)
-# Docuchat-ai-system
-AI-powered document Q&amp;A backend using Retrieval-Augmented Generation (RAG), built with Node.js, Express, PostgreSQL, pgvector, Prisma, and OpenAI.
 # DocuChat AI System
 
 AI-powered document Q&A backend using Retrieval-Augmented Generation (RAG), built with Node.js, Express, PostgreSQL, pgvector, Prisma, and OpenAI.
